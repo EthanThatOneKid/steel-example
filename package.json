@@ -1,0 +1,30 @@
+{
+  "name": "steel-example",
+  "version": "1.0.0",
+  "description": "Experimenting with the Steel API (steel.dev)",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "steel",
+    "browser",
+    "playwright",
+    "agent"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "playwright": "^1.49.1",
+    "steel-sdk": "^0.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.3"
+  }
+}
